@@ -10,6 +10,7 @@ public class CartDiscountFakeBuilder<T> {
 	private Integer multiplier = 1;
 	private double discountValue = 0.0;
 	private double valueWithTaxes = 0.0;
+	private double amount = 0.0;
 
 	private T parentBuilder;
 
@@ -50,6 +51,11 @@ public class CartDiscountFakeBuilder<T> {
 		return this;
 	}
 
+	public CartDiscountFakeBuilder<T> amount(double amount) {
+		this.amount = amount;
+		return this;
+	}
+
 	public CartDiscount build() {
 		CartDiscountFake discount = new CartDiscountFake();
 		discount.setDiscountId(discountId);
@@ -58,6 +64,7 @@ public class CartDiscountFakeBuilder<T> {
 		discount.setMultiplier(multiplier);
 		discount.setDiscountValue(discountValue);
 		discount.setValueWithTaxes(valueWithTaxes);
+		discount.setAmount(amount);
 		return discount;
 	}
 

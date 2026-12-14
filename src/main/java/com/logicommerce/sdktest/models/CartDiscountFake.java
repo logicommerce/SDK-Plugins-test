@@ -10,6 +10,7 @@ public class CartDiscountFake implements CartDiscount {
 	private Integer multiplier = 1;
 	private double discountValue = 0.0;
 	private double valueWithTaxes = 0.0;
+	private double amount = 0.0;
 
 	@Override
 	public int getDiscountId() {
@@ -41,6 +42,11 @@ public class CartDiscountFake implements CartDiscount {
 		return discountValue;
 	}
 
+	@Override
+	public double getAmount() {
+		return amount;
+	}
+
 	public void setDiscountId(int discountId) {
 		this.discountId = discountId;
 	}
@@ -63,6 +69,10 @@ public class CartDiscountFake implements CartDiscount {
 
 	public void setValueWithTaxes(double valueWithTaxes) {
 		this.valueWithTaxes = valueWithTaxes;
+	}
+
+	public void setAmount(double amount) {
+		this.amount = amount;
 	}
 
 }
