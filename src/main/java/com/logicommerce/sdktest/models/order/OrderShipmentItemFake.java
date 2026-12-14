@@ -12,6 +12,10 @@ public class OrderShipmentItemFake implements OrderShipmentItem {
 
 	private double weight;
 
+	private String name;
+
+	private String hash;
+
 	@Override
 	public Integer getId() {
 		return id;
@@ -32,6 +36,16 @@ public class OrderShipmentItemFake implements OrderShipmentItem {
 		return weight;
 	}
 
+	@Override
+	public String getName() {
+		return name;
+	}
+
+	@Override
+	public String getHash() {
+		return hash;
+	}
+
 	public void setId(Integer id) {
 		this.id = id;
 	}
@@ -47,4 +61,13 @@ public class OrderShipmentItemFake implements OrderShipmentItem {
 	public void setWeight(double weight) {
 		this.weight = weight;
 	}
+
+	public void setName(String name) {
+		this.name = name;
+	}
+
+	public void setHash(String hash) {
+		this.hash = hash;
+	}
+
 }
